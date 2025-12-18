@@ -1,11 +1,11 @@
 # viagens--landing-page: TravelDestination
 
 ## Descrição do projeto:
-    Basicamente, o projeto consiste em uma landing-page feita com html e css, a qual trata-se de um ponto turístico (Cataratas do Iguaçu).
-    A página foi feita com a finalidade de entregar e cumprir requisitos propostos em um projeto de certificação, referente a um curso voltado para desenvolvedores front-end, fornecido pela plataforma Dev-Start, em parceria com o Senai.
+Basicamente, o projeto consiste em uma landing-page feita com html e css, a qual trata-se de um ponto turístico (Cataratas do Iguaçu).
+A página foi feita com a finalidade de entregar e cumprir requisitos propostos em um projeto de certificação, referente a um curso voltado para desenvolvedores front-end, fornecido pela plataforma Dev-Start, em parceria com o Senai.
 
 ## O que foi utilizado para o desenvolvimento do projeto
-    Foram, basicamente, utilizadas, respectivamente, as linguagens de marcação de texto (HTML5) e estilização (CSS). As imagens utilizadas estão presentes na página "imagens", anexada no repositório, juntamente com os arquivos html e css.
+ Foram, basicamente, utilizadas, respectivamente, as linguagens de marcação de texto (HTML5) e estilização (CSS). As imagens utilizadas estão presentes na página "imagens", anexada no repositório, juntamente com os arquivos html e css.
 
 
 ## Especificações
