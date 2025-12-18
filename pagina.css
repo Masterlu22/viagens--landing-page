@@ -1,0 +1,229 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   }
+
+:root{
+--cor-de-fundo: #F5F7F8;
+--cor-links-navegacao: #333333;
+--cor-de-fundo-header: #FFFFFF;
+--cor-sombra-selecao-menu: #98bee9;
+--cor-selecao: #5D9CEC;
+--cor-texto-banner: #ffffff;
+--cor-de-fundo-overlay: #1a2a3a;
+--cor-de-fundo-minha-viagem: #ffffff;
+--cor-de-fundo-nos-encontre: #E3E9F0;
+--cor-de-fundo-conselhos: #F2EFE9;
+--cor-de-fundo-footer: #c2c2c2;
+}
+
+html{
+    scroll-behavior: smooth !important;
+    scroll-padding-top: 80px;
+}
+
+body {
+    min-height: 100vh;
+    width: 100%;
+    background-color: var(--cor-de-fundo);
+    font-family: 'Poppins';
+}
+
+.container {
+    max-width: 1080px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header {
+    background-color: var(--cor-de-fundo-header);
+    width: 100%;
+    padding: 20px;
+    position: fixed;
+    z-index: 999;
+    top: 0;
+}
+
+.logo {
+    width: 30%;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.menu {
+    width: 50%;
+    
+}
+
+.menu nav a {
+    color: var(--cor-links-navegacao);
+    margin: 0 10px;
+    text-decoration: none;
+    padding-right: 20px;
+    font-size: 20px;
+    transition: all 0.3s ease-in-out;
+
+}
+
+.menu a:hover {
+    text-shadow: 1px 1px 5px var(--cor-sombra-selecao-menu);
+    color: var(--cor-selecao);
+    
+}
+
+.conteudo-principal .banner {
+    width: 100%;
+    height: 750px;
+    background: url("/imagens/banner.gif") no-repeat center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 250px;
+    position: relative;
+}
+
+.conteudo-principal .banner h1 {
+    text-align: center;
+    font-size: 40px;
+    color: var(--cor-texto-banner);
+    font-family: 'Poppins';
+    font-weight: bold;
+    z-index: 1;
+}
+
+.overlay-banner{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: var(--cor-de-fundo-overlay);
+    width: 100%;
+    height: 750px;
+    opacity: 0.4;
+}
+
+
+.secao-info {
+text-align: justify;
+align-items: center;
+font-family: 'Poppins';
+font-size: 25px;
+}
+
+.secao-info div{
+    padding: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.secao-info h2{
+    text-align: center;
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.secao-info #conteudo-secao-minha-viagem{
+    padding: 100px 0;
+    background-color: var(--cor-de-fundo-minha-viagem);
+}
+
+.secao-info #conteudo-secao-minha-viagem #imagem-minha-viagem{
+    background-image: url('/imagens/minhaViagem.jpg');
+    background-size: cover;
+    background-attachment: local;
+    background-repeat: no-repeat;
+    background-position: relative;
+    width: 100%;
+    height: 600px;
+    margin-bottom: 30px;
+    display: flex;
+}
+
+
+.secao-info #conteudo-secao-nos-encontre{
+    background-color: var(--cor-de-fundo-nos-encontre);
+}
+
+.secao-info #conteudo-secao-nos-encontre #imagem-nos-encontre{
+       background-image: url('/imagens/imagemNosEncontre.jpg');
+    background-size: cover;
+    background-attachment: local;
+    background-repeat: no-repeat;
+    background-position: relative;
+    width: 100%;
+    height: 600px;
+    margin-bottom: 30px;
+    display: flex;
+}
+
+.secao-info #conteudo-secao-conselhos{
+    padding: 100px 20px;
+    background-color: var(--cor-de-fundo-conselhos);
+    display: flex;
+    justify-content: center;
+    
+}
+
+.secao-info #conteudo-secao-conselhos div{
+    max-width: 1600px;
+    width: 100%;
+    margin: auto;
+    padding: 0 100px;
+}
+
+.secao-info #conteudo-secao-conselhos #imagens-conselhos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    flex-direction: row;
+    padding: 0;
+}
+
+.secao-info #conteudo-secao-conselhos #imagens-conselhos img{
+    width: 48%;
+    height: 425px;
+   
+}
+
+
+.secao-info #conteudo-secao-nos-encontre article, #conteudo-secao-conselhos article{
+    width: 65%;
+}
+
+.secao-info aside{
+    width: 30%;
+    padding: 20px;
+    font-size: 18px;
+    border-radius: 10px;
+    border-left: 4px solid var(--cor-selecao);
+
+}
+footer{
+    background-color: var(--cor-de-fundo-footer);
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
